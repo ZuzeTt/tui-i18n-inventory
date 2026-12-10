@@ -1,0 +1,90 @@
+name: inventory
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Upstream ref to inventory
+        default: dev
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inventory
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repository
+        uses: actions/checkout@v5
+        with:
+          path: self
+          fetch-depth: 1
+
+      - name: Checkout upstream
+        uses: actions/checkout@v5
+        with:
+          repository: anomalyco/opencode
+          ref: ${{ github.event.inputs.ref || 'dev' }}
+          path: upstream
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: self/package-lock.json
+
+      - name: Install
+        working-directory: self
+        run: npm ci
+
+      - name: Extract
+        working-directory: self
+        run: |
+          set -euo pipefail
+          SHA="$(git -C ../upstream rev-parse --short=12 HEAD)"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          if [ -d latest ]; then rm -rf previous && mv latest previous; fi
+          mkdir -p latest
+          node extract.js ../upstream/packages/tui/src latest "$(git -C ../upstream rev-parse HEAD)"
+        id: extract
+
+      - name: Summarize
+        working-directory: self
+        run: node summarize.js latest previous metrics.json LATEST.md CHANGES.md
+
+      - name: Publish summary
+        run: cat LATEST.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: inventory
+          path: |
+            self/latest/inventory.json
+            self/latest/inventory.md
+            self/latest/templates.md
+            self/latest/plurals.md
+            self/latest/commands.md
+          retention-days: 90
+
+      - name: Commit
+        working-directory: self
+        run: |
+          set -euo pipefail
+          git config user.name "tui-i18n-inventory"
+          git config user.email "tui-i18n-inventory@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "inventory: upstream ${{ steps.extract.outputs.sha }}"
+          git push

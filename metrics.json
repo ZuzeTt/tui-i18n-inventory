@@ -1,0 +1,104 @@
+[
+  {
+    "commit": "1f95d087a6eea968c4a8600d30c950bb3105b783",
+    "date": "2026-12-10T04:21:44Z",
+    "unique": 921,
+    "strings": 829,
+    "occurrences": 1023,
+    "templates": 625,
+    "templateCopy": 136,
+    "plurals": 23,
+    "commands": 69,
+    "commandDefs": 76,
+    "surfaces": {
+      "Session view": {
+        "unique": 177,
+        "occurrences": 210
+      },
+      "Composer (session)": {
+        "unique": 28,
+        "occurrences": 29
+      },
+      "Mini": {
+        "unique": 61,
+        "occurrences": 74
+      },
+      "Diff viewer": {
+        "unique": 62,
+        "occurrences": 64
+      },
+      "Sidebar plugin · context": {
+        "unique": 4,
+        "occurrences": 4
+      },
+      "Sidebar plugin · limit": {
+        "unique": 2,
+        "occurrences": 2
+      },
+      "Sidebar plugin · mcp": {
+        "unique": 7,
+        "occurrences": 7
+      },
+      "Sidebar plugin · todo": {
+        "unique": 2,
+        "occurrences": 2
+      },
+      "Sidebar plugin · footer": {
+        "unique": 4,
+        "occurrences": 4
+      },
+      "Home screen": {
+        "unique": 4,
+        "occurrences": 4
+      },
+      "Composer plugin · btw": {
+        "unique": 7,
+        "occurrences": 8
+      },
+      "Composer plugin · goal": {
+        "unique": 12,
+        "occurrences": 12
+      },
+      "Composer plugin · footer": {
+        "unique": 3,
+        "occurrences": 3
+      },
+      "Dialog/component": {
+        "unique": 293,
+        "occurrences": 331
+      },
+      "Shared dialog": {
+        "unique": 59,
+        "occurrences": 66
+      },
+      "Command registry": {
+        "unique": 49,
+        "occurrences": 50
+      },
+      "Settings dialog": {
+        "unique": 74,
+        "occurrences": 74
+      },
+      "System": {
+        "unique": 60,
+        "occurrences": 64
+      },
+      "System · stats": {
+        "unique": 7,
+        "occurrences": 7
+      },
+      "System · plugins": {
+        "unique": 3,
+        "occurrences": 5
+      },
+      "System · stats-data": {
+        "unique": 2,
+        "occurrences": 2
+      },
+      "System · notifications": {
+        "unique": 1,
+        "occurrences": 1
+      }
+    }
+  }
+]

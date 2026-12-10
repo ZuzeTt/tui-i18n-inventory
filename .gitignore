@@ -1,0 +1,5 @@
+node_modules/
+latest/
+previous/
+*.test.md
+metrics.test.json

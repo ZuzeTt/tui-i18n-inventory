@@ -1,0 +1,14 @@
+{
+  "name": "tui-i18n-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nightly inventory of hardcoded strings in opencode's TUI, tracked over time",
+  "license": "MIT",
+  "scripts": {
+    "extract": "node extract.js",
+    "summarize": "node summarize.js"
+  },
+  "dependencies": {
+    "@babel/parser": "^8.1.6"
+  }
+}
