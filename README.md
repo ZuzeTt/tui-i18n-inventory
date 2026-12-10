@@ -1,5 +1,7 @@
 # tui-i18n-inventory
 
+[![inventory](https://github.com/ZuzeTt/tui-i18n-inventory/actions/workflows/inventory.yml/badge.svg)](https://github.com/ZuzeTt/tui-i18n-inventory/actions/workflows/inventory.yml)
+
 A nightly inventory of hardcoded user-facing strings in [opencode](https://github.com/anomalyco/opencode)'s
 terminal UI (`packages/tui`), tracked across commits.
 
