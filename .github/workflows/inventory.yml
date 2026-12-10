@@ -61,6 +61,7 @@ jobs:
         run: node summarize.js latest previous metrics.json LATEST.md CHANGES.md
 
       - name: Publish summary
+        working-directory: self
         run: cat LATEST.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload report
