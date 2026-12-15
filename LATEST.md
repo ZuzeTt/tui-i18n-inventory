@@ -1,28 +1,28 @@
 # TUI i18n inventory
 
-Upstream commit: `b083f86ea60060b0c450abfdef9dda78c3eb6fb7`  
-Updated: 2026-12-14T19:30:10Z
+Upstream commit: `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e`  
+Updated: 2026-12-15T23:19:54Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 926 | +3 |
-| unique strings | 834 | +3 |
-| occurrences | 1028 | +3 |
-| interpolated templates | 637 | -3 |
-| … of which are copy | 142 | -3 |
-| inline plural sites | 24 | +1 |
-| command ids | 70 | +1 |
-| command definitions | 77 | +1 |
+| unique (surface, string) pairs | 930 | +4 |
+| unique strings | 838 | +4 |
+| occurrences | 1033 | +5 |
+| interpolated templates | 655 | +18 |
+| … of which are copy | 141 | -1 |
+| inline plural sites | 24 | 0 |
+| command ids | 70 | 0 |
+| command definitions | 77 | 0 |
 
 ## Per surface
 
 | Surface | Unique | Occurrences |
 | --- | ---: | ---: |
-| Dialog/component | 297 | 335 |
-| Session view | 178 | 211 |
+| Dialog/component | 299 | 337 |
+| Session view | 178 | 212 |
 | Settings dialog | 74 | 74 |
+| Mini | 63 | 76 |
 | Diff viewer | 62 | 64 |
-| Mini | 61 | 74 |
 | System | 60 | 64 |
 | Shared dialog | 59 | 66 |
 | Command registry | 49 | 50 |
@@ -52,6 +52,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `b4b1e53ba13fa24c4c24ce63146ff8657c0f8bf3` | 2026-12-12 | 923 | +1 |
 | `abe58486108b6112f0089965a1e696ce82ae693f` | 2026-12-13 | 923 | 0 |
 | `b083f86ea60060b0c450abfdef9dda78c3eb6fb7` | 2026-12-14 | 926 | +3 |
+| `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
 
 ## Last run vs previous commit
 
