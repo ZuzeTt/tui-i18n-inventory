@@ -1,15 +1,15 @@
 # TUI i18n inventory
 
-Upstream commit: `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e`  
-Updated: 2026-12-15T23:19:54Z
+Upstream commit: `35ef896e8a84e42352a85fbee57722e45f026b45`  
+Updated: 2026-12-16T14:30:58Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 930 | +4 |
-| unique strings | 838 | +4 |
-| occurrences | 1033 | +5 |
-| interpolated templates | 655 | +18 |
-| … of which are copy | 141 | -1 |
+| unique (surface, string) pairs | 929 | -1 |
+| unique strings | 837 | -1 |
+| occurrences | 1032 | -1 |
+| interpolated templates | 656 | +1 |
+| … of which are copy | 141 | 0 |
 | inline plural sites | 24 | 0 |
 | command ids | 70 | 0 |
 | command definitions | 77 | 0 |
@@ -26,7 +26,7 @@ Updated: 2026-12-15T23:19:54Z
 | System | 60 | 64 |
 | Shared dialog | 59 | 66 |
 | Command registry | 49 | 50 |
-| Composer (session) | 28 | 29 |
+| Composer (session) | 27 | 28 |
 | Composer plugin · goal | 12 | 12 |
 | Sidebar plugin · mcp | 7 | 7 |
 | Composer plugin · btw | 7 | 8 |
@@ -53,6 +53,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `abe58486108b6112f0089965a1e696ce82ae693f` | 2026-12-13 | 923 | 0 |
 | `b083f86ea60060b0c450abfdef9dda78c3eb6fb7` | 2026-12-14 | 926 | +3 |
 | `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
+| `35ef896e8a84e42352a85fbee57722e45f026b45` | 2026-12-16 | 929 | -1 |
 
 ## Last run vs previous commit
 
