@@ -1,14 +1,14 @@
 # TUI i18n inventory
 
-Upstream commit: `35ef896e8a84e42352a85fbee57722e45f026b45`  
-Updated: 2026-12-16T14:30:58Z
+Upstream commit: `fead71077ddd264ac396a46078ce43313c7ddc6f`  
+Updated: 2026-12-17T09:59:15Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 929 | -1 |
-| unique strings | 837 | -1 |
-| occurrences | 1032 | -1 |
-| interpolated templates | 656 | +1 |
+| unique (surface, string) pairs | 930 | +1 |
+| unique strings | 837 | 0 |
+| occurrences | 1033 | +1 |
+| interpolated templates | 664 | +8 |
 | … of which are copy | 141 | 0 |
 | inline plural sites | 24 | 0 |
 | command ids | 70 | 0 |
@@ -31,7 +31,7 @@ Updated: 2026-12-16T14:30:58Z
 | Sidebar plugin · mcp | 7 | 7 |
 | Composer plugin · btw | 7 | 8 |
 | System · stats | 7 | 7 |
-| Sidebar plugin · context | 4 | 4 |
+| Sidebar plugin · context | 5 | 5 |
 | Sidebar plugin · footer | 4 | 4 |
 | Home screen | 4 | 4 |
 | Composer plugin · footer | 3 | 3 |
@@ -54,6 +54,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `b083f86ea60060b0c450abfdef9dda78c3eb6fb7` | 2026-12-14 | 926 | +3 |
 | `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
 | `35ef896e8a84e42352a85fbee57722e45f026b45` | 2026-12-16 | 929 | -1 |
+| `fead71077ddd264ac396a46078ce43313c7ddc6f` | 2026-12-17 | 930 | +1 |
 
 ## Last run vs previous commit
 
