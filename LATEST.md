@@ -1,14 +1,14 @@
 # TUI i18n inventory
 
-Upstream commit: `fead71077ddd264ac396a46078ce43313c7ddc6f`  
-Updated: 2026-12-17T09:59:15Z
+Upstream commit: `8a15345b62f6835851b24a97665c5d17a2cd584d`  
+Updated: 2026-12-18T09:46:00Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 930 | +1 |
+| unique (surface, string) pairs | 930 | 0 |
 | unique strings | 837 | 0 |
-| occurrences | 1033 | +1 |
-| interpolated templates | 664 | +8 |
+| occurrences | 1033 | 0 |
+| interpolated templates | 664 | 0 |
 | … of which are copy | 141 | 0 |
 | inline plural sites | 24 | 0 |
 | command ids | 70 | 0 |
@@ -55,6 +55,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
 | `35ef896e8a84e42352a85fbee57722e45f026b45` | 2026-12-16 | 929 | -1 |
 | `fead71077ddd264ac396a46078ce43313c7ddc6f` | 2026-12-17 | 930 | +1 |
+| `8a15345b62f6835851b24a97665c5d17a2cd584d` | 2026-12-18 | 930 | 0 |
 
 ## Last run vs previous commit
 
