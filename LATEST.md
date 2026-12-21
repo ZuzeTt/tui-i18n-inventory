@@ -1,7 +1,7 @@
 # TUI i18n inventory
 
-Upstream commit: `925b042095baf27a67111522656bcb6a6e6865f6`  
-Updated: 2026-12-20T09:30:10Z
+Upstream commit: `c48422cab9d3c018a274ff31ec1d6ab786f60927`  
+Updated: 2026-12-21T10:45:36Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
@@ -58,6 +58,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `8a15345b62f6835851b24a97665c5d17a2cd584d` | 2026-12-18 | 930 | 0 |
 | `b7600c4ea139d1081ed2ecc5a22a5d0b9755e4f9` | 2026-12-19 | 930 | 0 |
 | `925b042095baf27a67111522656bcb6a6e6865f6` | 2026-12-20 | 930 | 0 |
+| `c48422cab9d3c018a274ff31ec1d6ab786f60927` | 2026-12-21 | 930 | 0 |
 
 ## Last run vs previous commit
 
