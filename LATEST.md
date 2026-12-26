@@ -1,7 +1,7 @@
 # TUI i18n inventory
 
-Upstream commit: `371df757f506a14f817f5ff2ebb46105b1ab7d3d`  
-Updated: 2026-12-25T10:43:01Z
+Upstream commit: `d269e018b63f88a500da36ce01fa4a122088e4e6`  
+Updated: 2026-12-26T10:12:02Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
@@ -47,8 +47,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 
 | Commit | Date | Pairs | Δ |
 | --- | --- | ---: | ---: |
-| `6498423965ea362eb36fd79be710119194095739` | 2026-12-11 | 922 | — |
-| `b4b1e53ba13fa24c4c24ce63146ff8657c0f8bf3` | 2026-12-12 | 923 | +1 |
+| `b4b1e53ba13fa24c4c24ce63146ff8657c0f8bf3` | 2026-12-12 | 923 | — |
 | `abe58486108b6112f0089965a1e696ce82ae693f` | 2026-12-13 | 923 | 0 |
 | `b083f86ea60060b0c450abfdef9dda78c3eb6fb7` | 2026-12-14 | 926 | +3 |
 | `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
@@ -62,6 +61,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `a258b4aceb3fbf8db1320445545d0a7ebd911a4b` | 2026-12-23 | 930 | 0 |
 | `e654298e91eaaa9c7f85722807dbd5a3b9f2ac2d` | 2026-12-24 | 930 | 0 |
 | `371df757f506a14f817f5ff2ebb46105b1ab7d3d` | 2026-12-25 | 930 | 0 |
+| `d269e018b63f88a500da36ce01fa4a122088e4e6` | 2026-12-26 | 930 | 0 |
 
 ## Last run vs previous commit
 
