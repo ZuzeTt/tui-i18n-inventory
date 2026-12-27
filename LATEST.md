@@ -1,13 +1,13 @@
 # TUI i18n inventory
 
-Upstream commit: `d269e018b63f88a500da36ce01fa4a122088e4e6`  
-Updated: 2026-12-26T10:12:02Z
+Upstream commit: `e80852923c7100e0f845af60b4cbf7845d042dd8`  
+Updated: 2026-12-27T10:26:16Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 930 | 0 |
-| unique strings | 837 | 0 |
-| occurrences | 1033 | 0 |
+| unique (surface, string) pairs | 932 | +2 |
+| unique strings | 839 | +2 |
+| occurrences | 1035 | +2 |
 | interpolated templates | 664 | 0 |
 | … of which are copy | 141 | 0 |
 | inline plural sites | 24 | 0 |
@@ -19,7 +19,7 @@ Updated: 2026-12-26T10:12:02Z
 | Surface | Unique | Occurrences |
 | --- | ---: | ---: |
 | Dialog/component | 299 | 337 |
-| Session view | 178 | 212 |
+| Session view | 180 | 214 |
 | Settings dialog | 74 | 74 |
 | Mini | 63 | 76 |
 | Diff viewer | 62 | 64 |
@@ -47,8 +47,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 
 | Commit | Date | Pairs | Δ |
 | --- | --- | ---: | ---: |
-| `b4b1e53ba13fa24c4c24ce63146ff8657c0f8bf3` | 2026-12-12 | 923 | — |
-| `abe58486108b6112f0089965a1e696ce82ae693f` | 2026-12-13 | 923 | 0 |
+| `abe58486108b6112f0089965a1e696ce82ae693f` | 2026-12-13 | 923 | — |
 | `b083f86ea60060b0c450abfdef9dda78c3eb6fb7` | 2026-12-14 | 926 | +3 |
 | `87b7b9c13c5fe29f24dbd8081ad3172e3389f97e` | 2026-12-15 | 930 | +4 |
 | `35ef896e8a84e42352a85fbee57722e45f026b45` | 2026-12-16 | 929 | -1 |
@@ -62,6 +61,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `e654298e91eaaa9c7f85722807dbd5a3b9f2ac2d` | 2026-12-24 | 930 | 0 |
 | `371df757f506a14f817f5ff2ebb46105b1ab7d3d` | 2026-12-25 | 930 | 0 |
 | `d269e018b63f88a500da36ce01fa4a122088e4e6` | 2026-12-26 | 930 | 0 |
+| `e80852923c7100e0f845af60b4cbf7845d042dd8` | 2026-12-27 | 932 | +2 |
 
 ## Last run vs previous commit
 
