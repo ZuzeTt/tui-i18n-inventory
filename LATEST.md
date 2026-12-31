@@ -1,15 +1,15 @@
 # TUI i18n inventory
 
-Upstream commit: `b2341e803bb07db31d87a351d131602e20e38488`  
-Updated: 2026-12-30T10:52:32Z
+Upstream commit: `8610528310d1033fefdaa2a27bd6b7443680229b`  
+Updated: 2026-12-31T11:09:50Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 944 | 0 |
-| unique strings | 850 | 0 |
-| occurrences | 1049 | 0 |
-| interpolated templates | 681 | 0 |
-| … of which are copy | 143 | 0 |
+| unique (surface, string) pairs | 956 | +12 |
+| unique strings | 861 | +11 |
+| occurrences | 1062 | +13 |
+| interpolated templates | 682 | +1 |
+| … of which are copy | 144 | +1 |
 | inline plural sites | 24 | 0 |
 | command ids | 72 | 0 |
 | command definitions | 80 | 0 |
@@ -18,12 +18,12 @@ Updated: 2026-12-30T10:52:32Z
 
 | Surface | Unique | Occurrences |
 | --- | ---: | ---: |
-| Dialog/component | 304 | 343 |
-| Session view | 182 | 216 |
+| Dialog/component | 312 | 352 |
+| Session view | 183 | 217 |
 | Settings dialog | 74 | 74 |
 | Mini | 63 | 76 |
 | Diff viewer | 62 | 64 |
-| System | 61 | 65 |
+| System | 62 | 66 |
 | Shared dialog | 59 | 66 |
 | Command registry | 49 | 50 |
 | Composer (session) | 27 | 28 |
@@ -31,9 +31,9 @@ Updated: 2026-12-30T10:52:32Z
 | Composer plugin · btw | 9 | 11 |
 | Sidebar plugin · mcp | 7 | 7 |
 | System · stats | 7 | 7 |
+| Home screen | 6 | 6 |
 | Sidebar plugin · context | 5 | 5 |
 | Sidebar plugin · footer | 4 | 4 |
-| Home screen | 4 | 4 |
 | Composer plugin · footer | 3 | 3 |
 | System · plugins | 3 | 5 |
 | Sidebar plugin · limit | 2 | 2 |
@@ -48,8 +48,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 
 | Commit | Date | Pairs | Δ |
 | --- | --- | ---: | ---: |
-| `35ef896e8a84e42352a85fbee57722e45f026b45` | 2026-12-16 | 929 | — |
-| `fead71077ddd264ac396a46078ce43313c7ddc6f` | 2026-12-17 | 930 | +1 |
+| `fead71077ddd264ac396a46078ce43313c7ddc6f` | 2026-12-17 | 930 | — |
 | `8a15345b62f6835851b24a97665c5d17a2cd584d` | 2026-12-18 | 930 | 0 |
 | `b7600c4ea139d1081ed2ecc5a22a5d0b9755e4f9` | 2026-12-19 | 930 | 0 |
 | `925b042095baf27a67111522656bcb6a6e6865f6` | 2026-12-20 | 930 | 0 |
@@ -63,6 +62,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `cf6bfbec0186e4b57db2475bb3fc27cb890477e1` | 2026-12-28 | 937 | +5 |
 | `6a9f2e229eab04fd25035db2f973cf59d4f80dbc` | 2026-12-29 | 944 | +7 |
 | `b2341e803bb07db31d87a351d131602e20e38488` | 2026-12-30 | 944 | 0 |
+| `8610528310d1033fefdaa2a27bd6b7443680229b` | 2026-12-31 | 956 | +12 |
 
 ## Last run vs previous commit
 
