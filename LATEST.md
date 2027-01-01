@@ -1,15 +1,15 @@
 # TUI i18n inventory
 
-Upstream commit: `8610528310d1033fefdaa2a27bd6b7443680229b`  
-Updated: 2026-12-31T11:09:50Z
+Upstream commit: `473cf45d582a5b6b58c54fce11e1543590297ca4`  
+Updated: 2027-01-01T11:16:17Z
 
 | Metric | Value | vs previous run |
 | --- | ---: | ---: |
-| unique (surface, string) pairs | 956 | +12 |
-| unique strings | 861 | +11 |
-| occurrences | 1062 | +13 |
-| interpolated templates | 682 | +1 |
-| … of which are copy | 144 | +1 |
+| unique (surface, string) pairs | 956 | 0 |
+| unique strings | 861 | 0 |
+| occurrences | 1062 | 0 |
+| interpolated templates | 682 | 0 |
+| … of which are copy | 144 | 0 |
 | inline plural sites | 24 | 0 |
 | command ids | 72 | 0 |
 | command definitions | 80 | 0 |
@@ -48,8 +48,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 
 | Commit | Date | Pairs | Δ |
 | --- | --- | ---: | ---: |
-| `fead71077ddd264ac396a46078ce43313c7ddc6f` | 2026-12-17 | 930 | — |
-| `8a15345b62f6835851b24a97665c5d17a2cd584d` | 2026-12-18 | 930 | 0 |
+| `8a15345b62f6835851b24a97665c5d17a2cd584d` | 2026-12-18 | 930 | — |
 | `b7600c4ea139d1081ed2ecc5a22a5d0b9755e4f9` | 2026-12-19 | 930 | 0 |
 | `925b042095baf27a67111522656bcb6a6e6865f6` | 2026-12-20 | 930 | 0 |
 | `c48422cab9d3c018a274ff31ec1d6ab786f60927` | 2026-12-21 | 930 | 0 |
@@ -63,6 +62,7 @@ The pair count falls when a string is extracted into a catalog. A tick means the
 | `6a9f2e229eab04fd25035db2f973cf59d4f80dbc` | 2026-12-29 | 944 | +7 |
 | `b2341e803bb07db31d87a351d131602e20e38488` | 2026-12-30 | 944 | 0 |
 | `8610528310d1033fefdaa2a27bd6b7443680229b` | 2026-12-31 | 956 | +12 |
+| `473cf45d582a5b6b58c54fce11e1543590297ca4` | 2027-01-01 | 956 | 0 |
 
 ## Last run vs previous commit
 
